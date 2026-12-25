@@ -1,0 +1,27 @@
+# Private workspaces and local books
+.novel-breakdown/
+拆书文档/
+*.sqlite*
+*.db
+*.epub
+*.docx
+*.pdf
+*.txt
+!requirements.txt
+.env
+.env.*
+*.pem
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.coverage
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+dist/
+build/

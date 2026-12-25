@@ -1,0 +1,4 @@
+interface:
+  display_name: "找书与深度拆书 2.0"
+  short_description: "筛选热门网文，接续精读，从具体场景比较文笔、人物和长线回报"
+  default_prompt: "用 $novel-breakdown 查已有进度，围绕我的写作问题精读、比较并记录带章节证据的方法。"
