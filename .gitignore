@@ -1,6 +1,23 @@
 # Private workspaces and local books
 .novel-breakdown/
 拆书文档/
+单本/
+候选观察/
+写作经验库/
+阅读索引.json
+拆书交接.md
+网文拆书合集.*
+*.sqlite3*
+*.db-*
+*.log
+*.key
+*.p12
+*.pfx
+*.mobi
+*.azw3
+*.doc
+*.rtf
+*.zip
 *.sqlite*
 *.db
 *.epub
